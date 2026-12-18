@@ -2,8 +2,9 @@
 
 Repositório reunindo todas as entregas da disciplina de **Sistemas Operacionais** do curso superior em Tecnologia em Análise e Desenvolvimento de Sistemas (**TADS**) — **DIATINF / IFRN (Campus Natal-Central)**.
 
-- **Aluno:** Adriel
-- **Tecnologias principais:** Zig (`0.13.0`), Docker (`debian:bookworm-slim`) e Python
+- **Aluno:** Adriel Lucas Vasconcelos do Nascimento
+- **Matrícula:** 20261014040025
+- - **Tecnologias principais:** Zig (`0.13.0`), Docker (`debian:bookworm-slim`) e Python
 
 ---
 
@@ -19,7 +20,7 @@ Repositório reunindo todas as entregas da disciplina de **Sistemas Operacionais
 
 ---
 
-## Como executar as atividades em Zig (Docker)
+## Como executar as atividades em Zig no Docker
 
 Nas pastas `atividade-2/`, `atividade-3/` e `atividade-5/`, basta entrar na pasta desejada e construir e rodar o contêiner:
 
@@ -34,5 +35,5 @@ Dentro do contêiner (`/app`), os arquivos `.zig` já estarão copiados e pronto
 
 ## Observações
 
-- As atividades **2**, **3** e **5 (2.2)** também foram enviadas nos seus respectivos *forks* com Pull Requests abertos para atualização das tabelas nos repositórios da disciplina.
+- As atividades **2**, **3** e **5** também foram enviadas nos seus respectivos *forks* com Pull Requests abertos para atualização das tabelas nos repositórios da disciplina.
 - Todos os relatórios incluem a descrição das implementações, as saídas reais obtidas no terminal e a declaração de uso de IA, conforme orientação do professor. Além de alguns prints comprobátorios.
