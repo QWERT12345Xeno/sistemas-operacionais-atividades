@@ -4,7 +4,7 @@ Repositório reunindo todas as entregas da disciplina de **Sistemas Operacionais
 
 - **Aluno:** Adriel Lucas Vasconcelos do Nascimento
 - **Matrícula:** 20261014040025
-- - **Tecnologias principais:** Zig (`0.13.0`), Docker (`debian:bookworm-slim`) e Python
+- **Tecnologias principais:** Zig (`0.13.0`), Docker (`debian:bookworm-slim`) e Python
 
 ---
 
